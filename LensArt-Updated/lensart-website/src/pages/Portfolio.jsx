@@ -1,0 +1,3 @@
+import { Reveal, SectionHeading, CTA } from '../components/Layout'
+import ProjectGallery from '../components/ProjectGallery'
+export default function Portfolio(){return <><section className="page-hero compact"><div className="page-hero-glow"/><Reveal><span className="eyebrow">THE WORK / THE FEELING</span><h1>Every frame<br/><em>has a story.</em></h1><p>A collection of moments, thoughtfully seen and honestly told.</p></Reveal></section><section className="section-pad portfolio-page"><SectionHeading kicker="THE LENSART ARCHIVE" title="Selected" italic="stories."/><ProjectGallery/></section><div className="section-pad"><CTA/></div></>}

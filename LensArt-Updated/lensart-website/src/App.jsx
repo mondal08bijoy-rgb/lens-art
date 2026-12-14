@@ -1,0 +1,10 @@
+import { Routes, Route } from 'react-router-dom'
+import { PageShell } from './components/Layout'
+import Home from './pages/Home'
+import Portfolio from './pages/Portfolio'
+import Films from './pages/Films'
+import About from './pages/About'
+import Services from './pages/Services'
+import Contact from './pages/Contact'
+import NotFound from './pages/NotFound'
+export default function App(){return <PageShell><Routes><Route path="/" element={<Home/>}/><Route path="/portfolio" element={<Portfolio/>}/><Route path="/films" element={<Films/>}/><Route path="/about" element={<About/>}/><Route path="/services" element={<Services/>}/><Route path="/contact" element={<Contact/>}/><Route path="*" element={<NotFound/>}/></Routes></PageShell>}
